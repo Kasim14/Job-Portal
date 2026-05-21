@@ -1,16 +1,61 @@
-# React + Vite
+Job Portal 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Job Portal application built using React JS, Tailwind CSS, Clerk Authentication, and Supabase.
+The platform allows users to browse jobs, manage authentication securely, and experience a clean modern UI.
 
-Currently, two official plugins are available:
+✨ Features
+🔐 Secure Authentication using Clerk
+💼 Browse and Explore Jobs
+📱 Fully Responsive Design
+🎨 Modern UI with Tailwind CSS
+⚡ Fast Frontend with React JS + Vite
+☁️ Backend Services using Supabase
+👤 User Profile Management
+🔎 Job Search Functionality
+🧭 Smooth Routing with React Router
+🛠️ Tech Stack
+Frontend
+React JS
+Tailwind CSS
+React Router DOM
+Authentication
+Clerk
+Backend / Database
+Supabase
+📂 Project Structure
+src/
+│
+├── components/
+├── pages/
+├── assets/
+├── hooks/
+├── context/
+├── utils/
+└── App.jsx
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⚙️ Installation
+Clone the Repository
+git clone https://github.com/your-username/your-repo-name.git
+Navigate to Project
+cd your-repo-name
+Install Dependencies
+npm install
+Start Development Server
+npm run dev
+🔑 Environment Variables
 
-## React Compiler
+Create a .env file in the root directory and add:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+VITE_CLERK_PUBLISHABLE_KEY=your_clerk_key
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_key
 
-## Expanding the ESLint configuration
+Email Notifications
+👨‍💻 Author
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Mohammed Kasim
+
+GitHub: @kasim14
+⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
