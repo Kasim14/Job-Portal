@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "path": "companies/amazon.svg",
+        "name": "Amazon"
+    },
+    {
+        "id": 2,
+        "path": "companies/microsoft.webp",
+        "name": "Microsoft"
+    },
+    {
+        "id": 3,
+        "path": "companies/meta.svg",
+        "name": "Meta"
+    },
+    {
+        "id": 4,
+        "path": "companies/google.webp",
+        "name": "Google"
+    },
+    {
+        "id": 5,
+        "path": "companies/netflix.png",
+        "name": "Netflix"
+    },
+    {
+        "id": 6,
+        "path": "companies/ibm.svg",
+        "name": "IBM"
+    },
+    {
+        "id": 7,
+        "path": "companies/uber.svg",
+        "name": "Uber"
+    },
+    {
+        "id": 8,
+        "path": "companies/atlassian.svg",
+        "name": "Atlassian"
+    }
+]

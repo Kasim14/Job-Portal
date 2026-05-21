@@ -1,0 +1,18 @@
+[
+    {
+        "question": "How do I create an account?",
+        "answer": "You can create an account by clicking on the Sign Up button in the top right corner and following the registration process."
+    },
+    {
+        "question": "How do I post a job?",
+        "answer": "Navigate to the Post Job page, fill in the required details about the position, and submit the form."
+    },
+    {
+        "question": "How do I apply for a job?",
+        "answer": "Click on a job listing, review the details, and if interested, click the Apply button to submit your application."
+    },
+    {
+        "question": "Is there a fee for using the platform?",
+        "answer": "Creating an account and browsing jobs is free. Check our pricing page for details on premium features."
+    }
+]
